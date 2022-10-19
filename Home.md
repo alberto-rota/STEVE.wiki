@@ -10,16 +10,16 @@ For more info, contact the project maintainer at his [institutional e-mail](mail
 ***
 
 **Installation and Startup**
-* [Installation](https://github.com/alberto-rota/MSc-Thesis-Active-Constraints-in-RAMIS/wiki/Installation)
-* [dVRK startup](https://github.com/alberto-rota/MSc-Thesis-Active-Constraints-in-RAMIS/wiki/dVRK-Startup)
-* [Simulator Startup](https://github.com/alberto-rota/MSc-Thesis-Active-Constraints-in-RAMIS/wiki/Simulator-Startup)
+* [Installation](https://github.com/alberto-rota/STEVE/wiki/Installation)
+* [dVRK startup](https://github.com/alberto-rota/STEVE/wiki/dVRK-Startup)
+* [Simulator Startup](https://github.com/alberto-rota/STEVE/wiki/Simulator-Startup)
 
 **Usage**
-* [Teleoperation](https://github.com/alberto-rota/MSc-Thesis-Active-Constraints-in-RAMIS/wiki/dVRK-Startup)
-* [Commands](https://github.com/alberto-rota/MSc-Thesis-Active-Constraints-in-RAMIS/wiki/dVRK-Startup)
+* [Teleoperation](https://github.com/alberto-rota/STEVE/wiki/dVRK-Startup)
+* [Commands](https://github.com/alberto-rota/STEVE/wiki/dVRK-Startup)
 
 **Data Post-Processing**
 * [Metrics Evaluation]()
 
 **Experimental Protocol**
-* [Call for Surgeons](https://github.com/alberto-rota/MSc-Thesis-Active-Constraints-in-RAMIS/wiki/Call-For-Surgeons)
+* [Call for Surgeons](https://github.com/alberto-rota/STEVE/wiki/Call-For-Surgeons)
