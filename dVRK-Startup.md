@@ -41,11 +41,16 @@ This is a bash script that sources the ROS overlay, closes the safety relays and
 
 ## Your Computer
 When working on a Unity environment that shall read ROS topics from the dVRK system:
+* Your computer must be connected to the local network of the lab through the ROS ethernet cable
 * **RosSharp** must be a package imported into your project
 * Unity GameObjects subscribing to ROS topics must have a *RosConnector* component that links **to the IP address of the machine where the *rosbridge server* is running**. If, as this guide suggests, the *rosbridge server* has been launched on the dVRK station, use its IP **192.168.1.2**. In case the *rosbridge server* has been launched on the GRU machine, the IP that shall be used is **192.168.1.1**
 ***
 
-## Troubleshooting
+## Troubleshooting and common problems
 * IPs of the computers in the NearLab are static, hence they **should not** change by themselves. Check the correct IP of the machine of interest by running `ifconfig` (Linux) or `ipconfig` (Windows). IPs of a local ethernet connection always start with **192.168**
-* A very detailed documentation of the dVRK is provided at the [Wiki](https://github.com/jhu-dvrk/sawIntuitiveResearchKit/wiki) of the official repo from JHU
+* Check that you are working outside of the `(base)` conda environment in the **GRU** computer. If you are, run `conda deactivate` to exit it
+* Rosbridge server must be running on the **dVRK** machine. It should be launched AFTER the *roscore* on the **GRU** machine.
+* Switch the FireWire cable to the different port on the **dVRK**. When you launch `dvrk_simulator`, the relays should close correctly and the robot makes a subtle clicking noise.
+
+A very detailed documentation of the dVRK is provided at the [Wiki](https://github.com/jhu-dvrk/sawIntuitiveResearchKit/wiki) of the official repo from JHU
 
