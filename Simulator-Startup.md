@@ -1,4 +1,4 @@
-#![nearlab_banner](images/banner.jpg)
+![nearlab_banner](images/banner.jpg)
 # STEVE - *Simulator Startup*
 
 Make sure that you are properly connected to the dVRK local network and that you have successfully installed all the required packages. If that's the case, open the Unity project and check that:

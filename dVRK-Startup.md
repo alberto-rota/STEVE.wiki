@@ -4,8 +4,8 @@
 This page will guide you through the initialization and setup of the **dVRK** in the [NearLab](https://nearlab.polimi.it/medical/) at Building 7 of *Politecnico di Milano*.
 
 The lab features 3 computers: **GRU**, **dVRK** and **Win**. Using the daVinci surgical robot requires full access (log-in credentials are necessary) to at least GRU and dVRK.
-### IF YOU ARE DEPLOYING *STEVE* IN A DIFFERENT LOCATION, THIS PAGE WILL NOT BE OF ANY USE TO YOU AND YOU MUST REFER TO THE ROS NETWORK OF YOU LAB
 
+### IF YOU ARE DEPLOYING *STEVE* IN A DIFFERENT LOCATION, THIS PAGE WILL NOT BE OF ANY USE TO YOU AND YOU MUST REFER TO THE ROS NETWORK OF YOU LAB
 
 ***
 

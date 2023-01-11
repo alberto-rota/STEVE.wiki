@@ -3,6 +3,7 @@
 
 
 ## Requirements
+***
 **Unity:** Version 20.3.21f1 
 
 The simulator should run with no compatibility issues also on newer versions of Unity, but it has not been tested on those platforms. Therefore, using the version specified above is recommended, although it is not a strict requirement.

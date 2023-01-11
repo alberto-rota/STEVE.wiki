@@ -1,7 +1,7 @@
 ![nearlab_banner](images/banner.jpg)
 # STEVE - *Documentation*
 
-*This wiki is a work in progress and it is therefore **INCOMPLETE** as the project is currently undergoing development.*
+OK
 
 For more info, contact the project maintainer at his [institutional e-mail](mailto:alberto2.rota@mail.polimi.it) or his [personal e-mail](mailto:alberto_rota@outlook.com)
 
