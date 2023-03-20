@@ -1,17 +1,12 @@
-**Home**
-* [Get Started](https://github.com/alberto-rota/STEVE/wiki)
-  
-**Installation and Startup**
-* [Installation](https://github.com/alberto-rota/STEVE/wiki/Installation)
-* [dVRK startup](https://github.com/alberto-rota/STEVE/wiki/dVRK-Startup)
-* [Simulator Startup](https://github.com/alberto-rota/STEVE/wiki/Simulator-Startup)
 
-**Usage**
-* [Teleoperation](https://github.com/alberto-rota/STEVE/wiki/dVRK-Startup)
-* [Commands](https://github.com/alberto-rota/STEVE/wiki/dVRK-Startup)
-
-**Data Post-Processing**
-* [Metrics Evaluation]()
-
-**Experimental Protocol**
-* [Call for Surgeons](https://github.com/alberto-rota/STEVE/wiki/Call-For-Surgeons)
+  - [Virtual Simulator Basics](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/Simulator#virtual-simulator-basics)
+  - [Requirements](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/Simulator#requirements)
+  - [Installation](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/Simulator#installation)
+  - [STEP 1 - Power on the robot](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/Simulator#step-1---power-on-the-robot)
+  - [STEP 2 - Turn on the HRSVs](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/Simulator#step-2---turn-on-the-hrsvs)
+  - [STEP 4 - Start the ROS network](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/Simulator#step-4---start-the-ros-network)
+  - [STEP 5 - Launch the dVRK simulator console](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/Simulator#step-5---launch-the-dvrk-simulator-console)
+  - [STEP 6 - Launch the ROSBridge Server and the STEVE-ROSPacakge](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/Simulator#step-6---launch-the-rosbridge-server-and-the-steve-rospacakge)
+  - [STEP 7 - Launch Unity](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/Simulator#step-7---launch-unity)
+  - [STEP 9 - Launch the simulator](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/Simulator#step-9---launch-the-simulator)
+  - [Commands and the User Interface](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/Simulator#commands-and-the-user-interface)
